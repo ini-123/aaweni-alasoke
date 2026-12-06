@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Blessing A.",
+    "city": "Lagos",
+    "text": "Aweni Alasoke delivered my asoebi 2 weeks before the wedding. Perfect fit and quality!",
+    "visible": true,
+    "order": 1
+  },
+  {
+    "name": "Mama Tolu",
+    "city": "Abuja",
+    "text": "Best Aso-oke in the market. Colors don't fade and the price is affordable.",
+    "visible": true,
+    "order": 2
+  }
+]

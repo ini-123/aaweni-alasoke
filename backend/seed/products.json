@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Premium Aso-oke",
+    "price": "₦15,000 / 6 Yards",
+    "description": "100% Cotton, vibrant colors, no fading. Perfect for all styles.",
+    "badge": "sale",
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=70&w=1400&auto=format&fit=crop",
+    "thumb": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=70&w=600&auto=format&fit=crop",
+    "visible": true,
+    "order": 1
+  },
+  {
+    "name": "Asoebi Packages",
+    "price": "₦25,000 and above",
+    "description": "Matching fabrics for weddings and events. Bulk discounts available.",
+    "badge": "",
+    "image": "https://images.unsplash.com/photo-1539008835657-9e8e968c956b?q=70&w=1400&auto=format&fit=crop",
+    "thumb": "https://images.unsplash.com/photo-1539008835657-9e8e968c956b?q=70&w=600&auto=format&fit=crop",
+    "visible": true,
+    "order": 2
+  },
+  {
+    "name": "Evening Gowns",
+    "price": "₦35,000",
+    "description": "Ready-to-wear gowns for parties and special occasions.",
+    "badge": "featured",
+    "image": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?q=70&w=1400&auto=format&fit=crop",
+    "thumb": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?q=70&w=600&auto=format&fit=crop",
+    "visible": true,
+    "order": 3
+  }
+]
